@@ -1,0 +1,18 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/racc-1.8.1/ext/racc/cparse
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260222-51682-3ztjdq sitelibdir\=./.gem.20260222-51682-3ztjdq clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260222-51682-3ztjdq sitelibdir\=./.gem.20260222-51682-3ztjdq
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260222-51682-3ztjdq sitelibdir\=./.gem.20260222-51682-3ztjdq install
+install -c -p -m 755 cparse.so ./.gem.20260222-51682-3ztjdq/racc
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260222-51682-3ztjdq sitelibdir\=./.gem.20260222-51682-3ztjdq clean

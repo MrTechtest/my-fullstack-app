@@ -1,0 +1,46 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/puma-7.2.0/ext/puma_http11
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+checking for pkg-config for openssl... ["-I/nix/store/fgm3pz8486ksh3f94629lpb7xjr2wjp7-openssl-3.6.0-dev/include ", "-L/nix/store/g7lir5wb7g1a31szgw6n5wa0kbsq04zd-openssl-3.6.0/lib", "-lssl -lcrypto"]
+──── Using OpenSSL pkgconfig (openssl.pc) ────
+checking for openssl/bio.h... yes
+
+──── Below are yes for 1.0.2 & later ────
+checking for DTLS_method() in openssl/ssl.h... yes
+checking for SSL_CTX_set_session_cache_mode(NULL, 0) in openssl/ssl.h... yes
+
+──── Below are yes for 1.1.0 & later ────
+checking for TLS_server_method() in openssl/ssl.h... yes
+checking for SSL_CTX_set_min_proto_version(NULL, 0) in openssl/ssl.h... yes
+
+──── Below is yes for 1.1.0 and later, but isn't documented until 3.0.0 ────
+checking for SSL_CTX_set_dh_auto(NULL, 0) in openssl/ssl.h... yes
+
+──── Below is yes for 1.1.1 & later ────
+checking for SSL_CTX_set_ciphersuites(NULL, "") in openssl/ssl.h... yes
+
+──── Below is yes for 3.0.0 & later ────
+checking for SSL_get1_peer_certificate() in openssl/ssl.h... yes
+
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-uyi3w6 sitelibdir\=./.gem.20260222-52739-uyi3w6 clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-uyi3w6 sitelibdir\=./.gem.20260222-52739-uyi3w6
+compiling http11_parser.c
+compiling mini_ssl.c
+compiling puma_http11.c
+linking shared-object puma/puma_http11.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-uyi3w6 sitelibdir\=./.gem.20260222-52739-uyi3w6 install
+make: Warning: File 'Makefile' has modification time 6.2 s in the future
+linking shared-object puma/puma_http11.so
+install -c -p -m 755 puma_http11.so ./.gem.20260222-52739-uyi3w6/puma
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/puma-7.2.0/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-uyi3w6 sitelibdir\=./.gem.20260222-52739-uyi3w6 clean
+make: Warning: File 'Makefile' has modification time 5.5 s in the future
+make: warning:  Clock skew detected.  Your build may be incomplete.

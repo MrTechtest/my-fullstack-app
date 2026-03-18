@@ -1,0 +1,19 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/debug-1.11.1/ext/debug
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-9h5j5i sitelibdir\=./.gem.20260222-65521-9h5j5i clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-9h5j5i sitelibdir\=./.gem.20260222-65521-9h5j5i
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-9h5j5i sitelibdir\=./.gem.20260222-65521-9h5j5i install
+install -c -p -m 755 debug.so ./.gem.20260222-65521-9h5j5i/debug
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-9h5j5i sitelibdir\=./.gem.20260222-65521-9h5j5i clean

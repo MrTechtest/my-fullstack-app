@@ -1,0 +1,26 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/erb-6.0.1/ext/erb/escape
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-gbr0wt sitelibdir\=./.gem.20260222-52739-gbr0wt clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-gbr0wt sitelibdir\=./.gem.20260222-52739-gbr0wt
+make: Warning: File 'Makefile' has modification time 8.1 s in the future
+compiling escape.c
+linking shared-object erb/escape.so
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-gbr0wt sitelibdir\=./.gem.20260222-52739-gbr0wt install
+make: Warning: File 'Makefile' has modification time 7.2 s in the future
+linking shared-object erb/escape.so
+install -c -p -m 755 escape.so ./.gem.20260222-52739-gbr0wt/erb
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-gbr0wt sitelibdir\=./.gem.20260222-52739-gbr0wt clean
+make: Warning: File 'Makefile' has modification time 6.1 s in the future
+make: warning:  Clock skew detected.  Your build may be incomplete.

@@ -1,0 +1,22 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bcrypt_pbkdf-1.1.2/ext/mri
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-vi2vpz sitelibdir\=./.gem.20260222-52739-vi2vpz clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-vi2vpz sitelibdir\=./.gem.20260222-52739-vi2vpz
+compiling bcrypt_pbkdf.c
+compiling bcrypt_pbkdf_ext.c
+compiling blowfish.c
+compiling explicit_bzero.c
+compiling hash_sha512.c
+linking shared-object bcrypt_pbkdf_ext.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-vi2vpz sitelibdir\=./.gem.20260222-52739-vi2vpz install
+install -c -p -m 755 bcrypt_pbkdf_ext.so ./.gem.20260222-52739-vi2vpz
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-vi2vpz sitelibdir\=./.gem.20260222-52739-vi2vpz clean

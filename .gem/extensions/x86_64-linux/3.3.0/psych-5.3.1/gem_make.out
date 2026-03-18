@@ -1,0 +1,29 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/psych-5.3.1/ext/psych
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+checking for pkg-config for yaml-0.1... ["-I/nix/store/rslc4j81yyb6nn5bgw482cv88vn7jaf0-libyaml-0.2.5-dev/include ", "-L/nix/store/0s3m1rr713h04x5spxs31qvp8ribkjv5-libyaml-0.2.5/lib", "-lyaml"]
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/psych-5.3.1/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-rfql6s sitelibdir\=./.gem.20260222-65521-rfql6s clean
+cd libyaml && make clean
+/bin/sh: 1: cd: can't cd to libyaml
+make: [Makefile:283: clean-so] Error 2 (ignored)
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/psych-5.3.1/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-rfql6s sitelibdir\=./.gem.20260222-65521-rfql6s
+compiling psych.c
+compiling psych_emitter.c
+compiling psych_parser.c
+compiling psych_to_ruby.c
+compiling psych_yaml_tree.c
+linking shared-object psych.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/psych-5.3.1/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-rfql6s sitelibdir\=./.gem.20260222-65521-rfql6s install
+install -c -p -m 755 psych.so ./.gem.20260222-65521-rfql6s
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/psych-5.3.1/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20260222-65521-rfql6s sitelibdir\=./.gem.20260222-65521-rfql6s clean
+cd libyaml && make clean
+/bin/sh: 1: cd: can't cd to libyaml
+make: [Makefile:283: clean-so] Error 2 (ignored)

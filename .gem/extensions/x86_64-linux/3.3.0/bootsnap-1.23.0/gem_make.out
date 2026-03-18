@@ -1,0 +1,23 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bootsnap-1.23.0/ext/bootsnap
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for fstatat() in sys/stat.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-5cqy8z sitelibdir\=./.gem.20260222-52739-5cqy8z clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-5cqy8z sitelibdir\=./.gem.20260222-52739-5cqy8z
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-5cqy8z sitelibdir\=./.gem.20260222-52739-5cqy8z install
+install -c -p -m 755 bootsnap.so ./.gem.20260222-52739-5cqy8z/bootsnap
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/bootsnap-1.23.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-5cqy8z sitelibdir\=./.gem.20260222-52739-5cqy8z clean

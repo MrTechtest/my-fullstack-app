@@ -1,0 +1,19 @@
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/stringio-3.2.0/ext/stringio
+/nix/store/6jz2pgmsh06z9a83qi33f6lp9w2q6mzm-ruby-3.3.10/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-xr0wjk sitelibdir\=./.gem.20260222-52739-xr0wjk clean
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-xr0wjk sitelibdir\=./.gem.20260222-52739-xr0wjk
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-xr0wjk sitelibdir\=./.gem.20260222-52739-xr0wjk install
+install -c -p -m 755 stringio.so ./.gem.20260222-52739-xr0wjk
+
+current directory: /home/tomoya/my-fullstack-app/.gem/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260222-52739-xr0wjk sitelibdir\=./.gem.20260222-52739-xr0wjk clean
