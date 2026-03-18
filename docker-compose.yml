@@ -18,3 +18,24 @@ services:
     image: memcached:alpine
     ports:
       - "11211:11211"
+    
+  backend:
+    build: ./backend
+    volumes:
+      - ./backend:/app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+      - redis
+    environment:
+      DATABASE_URL: mysql2://root:password@db:3306/my_app_development
+
+  frontend:
+    build: ./frontend
+    volumes:
+      - ./frontend:/app
+    ports:
+      - "3001:3001"
+    environment:
+      - API_URL=http://backend:3000
